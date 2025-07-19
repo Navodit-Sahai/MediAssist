@@ -1,0 +1,57 @@
+🏥 NAV:AI HOSPITAL AND MEDICINARY CENTER, LUCKNOW  
+============================================================
+Doctor: Dr. NAVODIT SAHAI, MD (AI Medicine & Diagnostics)  
+Reg. No.: UP-REG/AI-HOSP/2025                         Date: 19-07-2025
+
+🧍‍ Patient Details  
+---------------------  
+- Name: Ram Prasad  
+- Age / Gender: 67 / Male
+- Weight(in Kg): 75.0 kg
+- Previous History: Hypertension and high cholesterol  
+- Symptoms: chest tightness, shortness of breath, dizziness
+
+🩺 Probable Diagnosis  
+------------------------  
+- Condition: chest tightness, shortness of breath, dizziness 
+- Prognosis: heart attack. It is a condition in which the blood flow to the heart is blocked, causing damage to the heart muscle. Symptoms include chest pain or discomfort, shortness of breath, and dizziness. 
+
+💊 Prescription - Medications  
+-------------------------------  
+| S.No | Medicine Name       | Frequency                     |  Dosage(mg)      |
+|------|---------------------|-------------------------------|------------------|
+| 1    | Aspirin            | 1 tablet, once a day         |  75             |
+| 2    | Clopidogrel        | 1 tablet, twice a day        |  75             |
+| 3    | Metoprolol         | 1 tablet, twice a day        |  50             |
+| 4    | Atorvastatin       | 1 tablet, once a day         |  40             |
+| 5    | Furosemide         | 1 tablet, once a day         |  40             |
+
+🧪 Recommended Tests / Scans  
+-------------------------------  
+- Electrocardiogram (ECG)  
+- Chest X-ray  
+- Blood tests (Troponin I/T, CK-MB, and Myoglobin)  
+- Echocardiogram  
+- Cardiac Catheterization and Angiography (if necessary)
+
+🥗 Dietary Recommendations  
+----------------------------  
+- Avoid oily/spicy food  
+- Drink 2–3 liters water daily  
+- Include fruits and light food  
+- Reduce sodium intake to less than 2 grams per day  
+- Limit fat intake to less than 20% of total daily calories
+
+⚠️ Precautions  
+----------------  
+- Complete full medication course  
+- Take proper rest  
+- Reconsult if symptoms persist  
+- Avoid self-medication  
+- Monitor blood pressure and cholesterol levels regularly
+
+Digitally Authenticated by NAV:AI Hospital System  
+Doctor Signature: Dr. Navodit Sahai 🖊️  
+Date: 19-07-2025  
+============================================================
+Note: The prescribed medications and dosages are based on the patient's age, gender, weight, and previous medical history. However, please consult with a real doctor before taking any medication.

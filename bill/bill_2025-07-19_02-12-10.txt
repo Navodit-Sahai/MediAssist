@@ -1,0 +1,11 @@
+🧾 Prescription Bill
+--------------------------------------------------------------
+Medicine                  | Composition                    | Dosage     | Pack                 | Price (₹)
+--------------------------------------------------------------------------------------------------------------
+Aspirin                   | Aspirin (75mg)                 | 75         | strip of 10 tablets  | ₹2.05
+Clopidogrel               | Clopidogrel (75mg)             | 75         | strip of 1 Tablet    | ₹5.00
+Metoprolol                | Metoprolol Tartrate (50mg)     | 50         | strip of 10 tablets  | ₹6.00
+Atorvastatin              | Atorvastatin (40mg)            | 40         | strip of 10 tablets  | ₹18.00
+Furosemide                | Furosemide (40mg)              | 40         | strip of 10 tablets  | ₹3.30
+--------------------------------------------------------------------------------------------------------------
+                                                                                               Total: ₹34.35

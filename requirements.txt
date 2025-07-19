@@ -1,0 +1,12 @@
+langchain-groq
+langchain_community
+sentence-transformers
+numpy
+pandas
+matplotlib
+selenium
+langgraph
+pyPDF
+dotenv
+fastapi
+streamlit

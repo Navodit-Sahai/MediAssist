@@ -1,0 +1,65 @@
+Based on the patient's symptoms, disease, and medical history, I recommend the following additional medicines and tests:
+
+**Medicines:**
+
+1. **Nitrofurantoin**: This antibiotic is effective in treating Urinary Tract Infections (UTIs). Considering the patient's age, weight, and medical history, I recommend a dosage of 100mg, twice a day, for 7-10 days.
+
+2. **Ursodiol**: This medication helps in treating UTIs by reducing the concentration of bacteria in the urine. I recommend a dosage of 300mg, thrice a day, for 7-10 days.
+
+**Tests:**
+
+1. **Urinalysis**: This test is necessary to confirm the diagnosis of UTI and to monitor the effectiveness of the treatment.
+2. **Blood Sugar Level Test**: As the patient has Type 2 Diabetes, it is essential to monitor the blood sugar levels to ensure that the medication is not affecting the sugar levels.
+
+Here is the full final prescription report:
+
+🏥 NAV:AI HOSPITAL AND MEDICINARY CENTER, LUCKNOW  
+============================================================
+Doctor: Dr. NAVODIT SAHAI, MD (AI Medicine & Diagnostics)  
+Reg. No.: UP-REG/AI-HOSP/2025                         Date: 19-07-2025
+
+🧍‍ Patient Details  
+---------------------  
+- Name: Shalini Mehta  
+- Age / Gender: 52 / Female
+- Weight(in Kg): 74.0 kg
+- Previous History: Type 2 Diabetes for 10 years, taking Metformin  
+- Symptoms: frequent urination, fatigue, blurry vision
+
+🩺 Probable Diagnosis  
+------------------------  
+- Condition: frequent urination, fatigue, blurry vision 
+- Prognosis: Urinary Tract Infection
+
+💊 Prescription - Medications  
+-------------------------------  
+| S.No | Medicine Name       | Frequency                     |  Dosage(mg)      |
+|------|---------------------|-------------------------------|------------------|
+| 1    | Antibiotics         | Twice a day                   |  500            |
+| 2    | Pain relievers      | As needed                     |  500            |
+| 3    | Nitrofurantoin      | Twice a day                   |  100            |
+| 4    | Ursodiol           | Thrice a day                  |  300            |
+| 5    | Metformin          | As prescribed previously      |  As prescribed  |
+
+🧪 Recommended Tests / Scans  
+-------------------------------  
+- Urinalysis  
+- Blood Sugar Level Test  
+
+🥗 Dietary Recommendations  
+----------------------------  
+- Avoid oily/spicy food  
+- Drink 2–3 liters water daily  
+- Include fruits and light food  
+
+⚠️ Precautions  
+----------------  
+- Complete full medication course  
+- Take proper rest  
+- Reconsult if symptoms persist  
+- Avoid self-medication  
+
+Digitally Authenticated by NAV:AI Hospital System  
+Doctor Signature: Dr. Navodit Sahai 🖊️  
+Date: 19-07-2025  
+============================================================
