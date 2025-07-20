@@ -15,18 +15,18 @@ graph_builder.set_finish_point("make_bill")
 graph = graph_builder.compile()
 
 person = Person(
-    name="Ishaan Malik",
-    age=22,
-    gender="Male",
-    history="Liver enzyme irregularities in childhood",
-    weight=58
+    name="Sneha Rao",
+    age=27,
+    gender="Female",
+    history="No prior chronic illness",
+    weight=60
 )
 
 state = medstate(
     person=person,
-    symptoms="vomiting, diarrhea, stomach cramps, dehydration",
+    symptoms="burning sensation during urination, frequent urge to urinate, lower abdominal pain",
     summary=None,
     prescription_path=None,
     bill_path=None
 )
-print("lang_done")
+result = graph.invoke(state)

@@ -5,6 +5,8 @@ from functions.llm import model
 import os
 from pydantic_models import Person
 from pydantic_models import response
+from dotenv import load_dotenv
+load_dotenv()
 
 def generate_prescription_report(person: Person, pred: response, diet: str = None, tests=None):
     template ="""
@@ -45,6 +47,8 @@ def generate_prescription_report(person: Person, pred: response, diet: str = Non
     - Condition: {symptoms} 
     - Prognosis: {disease}
 
+    You MUST include **at least two real medicines** based on the symptoms and patient history.  
+    Use this **exact markdown table format**, and do NOT leave it empty. 
     💊 Prescription - Medications  
     -------------------------------  
     | S.No | Medicine Name       | Frequency                     |  Dosage(mg)      |

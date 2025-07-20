@@ -1,0 +1,50 @@
+🏥 NAV:AI HOSPITAL AND MEDICINARY CENTER, LUCKNOW  
+============================================================
+Doctor: Dr. NAVODIT SAHAI, MD (AI Medicine & Diagnostics)  
+Reg. No.: UP-REG/AI-HOSP/2025                         Date: 20-07-2025
+
+🧍‍ Patient Details  
+---------------------  
+- Name: Rakesh Mehra  
+- Age / Gender: 65 / Male
+- Weight(in Kg): 80.0 kg
+- Previous History: Diabetes and high blood pressure  
+- Symptoms: chest pain, shortness of breath, fatigue, sweating
+
+🩺 Probable Diagnosis  
+------------------------  
+- Condition: chest pain, shortness of breath, fatigue, sweating 
+- Prognosis: heart attack
+
+💊 Prescription - Medications  
+-------------------------------  
+| S.No | Medicine Name       | Frequency                     |  Dosage(mg)      |
+|------|---------------------|-------------------------------|------------------|
+| 1    | Aspirin             | 1 tablet, twice daily          |  75mg            |
+| 2    | Metoprolol          | 1 tablet, once daily           |  25mg            |
+
+🧪 Recommended Tests / Scans  
+-------------------------------  
+- Electrocardiogram (ECG)  
+- Blood tests for cardiac enzymes and troponin  
+- Chest X-ray  
+
+🥗 Dietary Recommendations  
+------------------------------  
+- Avoid oily/spicy food  
+- Drink 2–3 liters water daily  
+- Include fruits and light food  
+- Limit salt and sugar intake  
+
+⚠️ Precautions  
+----------------  
+- Complete full medication course  
+- Take proper rest  
+- Reconsult if symptoms persist  
+- Avoid self-medication  
+- Monitor blood sugar and blood pressure regularly  
+
+Digitally Authenticated by NAV:AI Hospital System  
+Doctor Signature: Dr. Navodit Sahai 🖊️  
+Date: 20-07-2025  
+============================================================

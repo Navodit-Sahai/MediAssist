@@ -1,0 +1,49 @@
+Here is the full final prescription report:
+
+🏥 NAV:AI HOSPITAL AND MEDICINARY CENTER, LUCKNOW  
+============================================================
+Doctor: Dr. NAVODIT SAHAI, MD (AI Medicine & Diagnostics)  
+Reg. No.: UP-REG/AI-HOSP/2025                         Date: 20-07-2025
+
+🧍‍ Patient Details  
+---------------------  
+- Name: Sneha Rao  
+- Age / Gender: 27 / Female
+- Weight(in Kg): 60.0 kg
+- Previous History: No prior chronic illness  
+- Symptoms: burning sensation during urination, frequent urge to urinate, lower abdominal pain
+
+🩺 Probable Diagnosis  
+------------------------  
+- Condition: burning sensation during urination, frequent urge to urinate, lower abdominal pain 
+- Prognosis: Urinary Tract Infection (UTI) - characterized by swelling of mucous membrane of urinogenital tract and burning sensation during passing of urine.
+
+💊 Prescription - Medications  
+-------------------------------  
+| S.No | Medicine Name       | Frequency                     |  Dosage(mg)      |
+|------|---------------------|-------------------------------|------------------|
+| 1    | Nitrofurantoin      | 2 times a day, after meals    |  100mg          |
+| 2    | Phenazopyridine     | 3 times a day, after meals    |  200mg          |
+
+🧪 Recommended Tests / Scans  
+-------------------------------  
+- Urine Culture Test
+- Urinalysis
+
+🥗 Dietary Recommendations  
+----------------------------  
+- Avoid oily/spicy food  
+- Drink 2–3 liters water daily  
+- Include fruits and light food  
+
+⚠️ Precautions  
+----------------  
+- Complete full medication course  
+- Take proper rest  
+- Reconsult if symptoms persist  
+- Avoid self-medication  
+
+Digitally Authenticated by NAV:AI Hospital System  
+Doctor Signature: Dr. Navodit Sahai 🖊️  
+Date: 20-07-2025  
+============================================================

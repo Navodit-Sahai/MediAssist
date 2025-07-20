@@ -1,0 +1,47 @@
+🏥 NAV:AI HOSPITAL AND MEDICINARY CENTER, LUCKNOW  
+============================================================
+Doctor: Dr. NAVODIT SAHAI, MD (AI Medicine & Diagnostics)  
+Reg. No.: UP-REG/AI-HOSP/2025                         Date: 20-07-2025
+
+🧍‍ Patient Details  
+---------------------  
+- Name: Priya Sharma  
+- Age / Gender: 29 / Female
+- Weight(in Kg): 56.0 kg
+- Previous History: Mild asthma during childhood  
+- Symptoms: persistent dry cough, mild fever, fatigue, sore throat
+
+🩺 Probable Diagnosis  
+------------------------  
+- Condition: persistent dry cough, mild fever, fatigue, sore throat 
+- Prognosis: pneumonia
+
+💊 Prescription - Medications  
+-------------------------------  
+| S.No | Medicine Name       | Frequency                     |  Dosage(mg)      |
+|------|---------------------|-------------------------------|------------------|
+| 1    | Azithromycin       | 1 tablet, 3 times a day        | 500mg           |
+| 2    | Acetaminophen      | 1 tablet, every 6 hours       | 325mg           |
+
+🧪 Recommended Tests / Scans  
+-------------------------------  
+- Chest X-ray to confirm pneumonia diagnosis
+- Complete Blood Count (CBC) to monitor infection severity
+
+🥗 Dietary Recommendations  
+----------------------------  
+- Avoid oily/spicy food  
+- Drink 2–3 liters water daily  
+- Include fruits and light food  
+
+⚠️ Precautions  
+----------------  
+- Complete full medication course  
+- Take proper rest  
+- Reconsult if symptoms persist  
+- Avoid self-medication  
+
+Digitally Authenticated by NAV:AI Hospital System  
+Doctor Signature: Dr. Navodit Sahai 🖊️  
+Date: 20-07-2025  
+============================================================
