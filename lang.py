@@ -3,7 +3,6 @@ from pydantic_models import medstate, Person
 from agents.predictor import press_inp
 from agents.prescription import output
 from agents.billmaker import billmaker
-# Build the graph
 graph_builder = StateGraph(medstate)
 graph_builder.add_node("get_prediction", press_inp)
 graph_builder.add_node("make_prescription", output)

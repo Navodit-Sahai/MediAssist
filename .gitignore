@@ -1,2 +1,15 @@
+# Ignore environment files
 .env
-/data
+
+# Ignore virtual environments
+venv/
+.venv/
+myenv/
+env/
+
+# Ignore S3 folder
+S3/
+
+# Ignore common cache
+__pycache__/
+*.pyc
