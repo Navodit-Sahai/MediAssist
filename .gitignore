@@ -4,7 +4,7 @@
 # Ignore virtual environments
 venv/
 .venv/
-myenv/
+medienv/
 env/
 
 # Ignore S3 folder
