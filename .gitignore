@@ -1,15 +1,16 @@
-# Ignore environment files
-.env
-
-# Ignore virtual environments
+# Ignore environment folders
+medienv/
 venv/
 .venv/
-medienv/
 env/
 
-# Ignore S3 folder
-S3/
+# Ignore big data files
+*.pdf
+*.zip
+*.rar
+*.tar
+*.gz
 
-# Ignore common cache
+# Ignore cache
 __pycache__/
 *.pyc
